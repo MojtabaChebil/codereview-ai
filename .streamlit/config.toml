@@ -1,0 +1,33 @@
+# "Annotated code": a light lilac page, deep indigo ink, one violet accent,
+# and a dark editor panel where the review marks each flagged line.
+[theme]
+base = "light"
+primaryColor = "#5B3CF5"
+backgroundColor = "#F4F2FB"
+secondaryBackgroundColor = "#EAE6F7"
+textColor = "#19142F"
+redColor = "#E5484D"
+orangeColor = "#EF7D16"
+yellowColor = "#C99400"
+blueColor = "#2F7DF6"
+violetColor = "#5B3CF5"
+linkColor = "#5B3CF5"
+borderColor = "#DCD6EE"
+showWidgetBorder = true
+baseRadius = "10px"
+buttonRadius = "10px"
+font = "Bricolage Grotesque:https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap"
+headingFont = "Bricolage Grotesque:https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap"
+codeBackgroundColor = "#17132B"
+codeTextColor = "#E9E5FF"
+headingFontWeights = [800, 700, 700, 600, 600, 600]
+
+[server]
+maxUploadSize = 1
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
