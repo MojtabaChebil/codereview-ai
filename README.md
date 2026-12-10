@@ -9,7 +9,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![Tests](https://img.shields.io/badge/tests-30%20passing-34d399)
 
-[**Live demo**](#) · [Portfolio](https://mojtabachebil.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mojtaba-chebil-09996a18a/)
+[**Live demo**](https://codereview-ai-9.streamlit.app/) · [Portfolio](https://mojtabachebil.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mojtaba-chebil-09996a18a/)
 
 </div>
 
