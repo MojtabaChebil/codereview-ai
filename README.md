@@ -11,8 +11,6 @@
 
 [**Live demo**](#) · [Portfolio](https://mojtabachebil.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mojtaba-chebil-09996a18a/)
 
-<img src="docs/screenshot-en.png" alt="CodeReview AI screenshot" width="900">
-
 </div>
 
 ## What it does
@@ -67,6 +65,6 @@ ruff check .     # linting
 
 <div align="center">
 
-Built by **Mojtaba Chebil** · [Portfolio](https://mojtabachebil.vercel.app) · [GitHub](https://github.com/MojtabaChebil) · MIT License
+Built by **Mojtaba Chebil** · [Portfolio](https://mojtabachebil.vercel.app) · [GitHub](https://github.com/MojtabaChebil) 
 
 </div>
